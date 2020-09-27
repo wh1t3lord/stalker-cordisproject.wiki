@@ -3,5 +3,4 @@
 3. Run install.bat on windows or install.sh on linux
 4. Open project in Visual Studio on windows or in YourIDEName on linux.
 5. Build
-
-[[Run (EN)]]
+6. [[Run (EN)]]
