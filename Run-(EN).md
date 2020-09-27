@@ -1,6 +1,6 @@
 # Windows - Visual Studio
 
-* Open Properties of xr_3da project and set path where your game is to working directory
+* Open Properties of xr_3da project and set path to working directory where your game is
 * * Right mouse button on xr_3da project
 * * Properties
 * * Configuration Properties
