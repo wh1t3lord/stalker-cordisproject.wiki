@@ -1,6 +1,6 @@
 # Pages
 <p>
 <ul>
-<li>[[Installation]]</li>
+<li>[[[English] Installation]]</li>
 </ul>
 </p>
