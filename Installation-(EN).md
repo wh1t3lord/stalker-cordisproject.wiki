@@ -1,3 +1,5 @@
+# You must have installed Git on your system
+
 1. git clone https://github.com/diamondhat/cordisproject.git
 2. Do the checkout to needed branch or do nothing and stay on master (e.g. git checkout dev)
 3. Run install.bat on windows or install.sh on linux
