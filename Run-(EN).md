@@ -9,4 +9,4 @@
 * * Set path to Working Directory field
 * * For example: W:\Games\S.T.A.L.K.E.R. Call of Pripyat\bin
 
-* You must check that you set up your settings to <strong>current configuration of project</strong>, in order to check this you must see to up header of field Configuration and you must see to Active() states for Configuration Name and for configuration type.
+* You must check that you set up your settings to <strong>current configuration of project</strong>, in order to check this you must see to up header of field Configuration and you must see two Active() states for Configuration Name and for configuration type.
