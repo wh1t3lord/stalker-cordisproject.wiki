@@ -8,3 +8,5 @@
 4. Open project in Visual Studio on windows or in YourIDEName on linux.
 5. Build
 6. [[Run (EN)]]
+
+[[Home]]
