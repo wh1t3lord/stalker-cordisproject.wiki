@@ -1,5 +1,7 @@
 # Windows - Visual Studio
 
+## Выдолжны установить запускаемый проект в Visual Studio - xr_3da
+
 * Укажите в настройках проекта xr_3da путь для рабочей директории (Working Directory)
 * * Правой кнопкой мыши по xr_3da значку
 * * Properties
