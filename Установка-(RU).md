@@ -1,4 +1,6 @@
-# У вас должен быть установлен Git
+# У вас должен быть установлен 
+- Git
+- Cmake
 
 1. git clone https://github.com/diamondhat/cordisproject.git
 2. Переключитесь на нужную ветку или оставайтесь на первоначальной (к примеру git checkout dev)
