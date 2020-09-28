@@ -1,4 +1,6 @@
-# You must have installed Git on your system
+# You must have installed on your system this
+- Git
+- Cmake
 
 1. git clone https://github.com/diamondhat/cordisproject.git
 2. Do the checkout to needed branch or do nothing and stay on master (e.g. git checkout dev)
