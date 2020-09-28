@@ -1,5 +1,7 @@
 # Windows - Visual Studio
 
+## You must set a runnable project (xr_3da) in your solution
+
 * Open Properties of xr_3da project and set path to working directory where your game is
 * * Right mouse button on xr_3da project
 * * Properties
