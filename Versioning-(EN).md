@@ -1,12 +1,15 @@
 vglobal_feature_fits_with_roadmap.total_count_of_commits_of_current_branch (как пример: v1.2114)
 
 The first value of version (before '.') fits with following: 
-- Reduce total size of repository and restructured project which can't follow of OpenXRay's structure (v0.xxxx)
+- Reduce total size of repository and restructured project which can't follow of OpenXRay's structure (v0.xxxx) (done)
 - Rewritten all lua scripts to C++ (v1.xxxx)
 - Written own SDK (v2.xxxx)
 - Created own renderer based on Vulkan API (~ v3.xxxx)
-- In-Game Physics based on Bullet Physics (~ v4.xxxx)
 - Vector UI based on HTML/CSS usage (~ v5.xxxx)
+- PBR (~ v15.xxxx)
+
+[There is no guarantee]
+- In-Game Physics based on Bullet Physics (~ v4.xxxx)
 - Fixed animation, character animations (~ v6.xxxx) 
 - Supported C++26 and removed all previous legacy of standards, used all features (as it can) of C++20 (~ v7.xxxx)
 - Remove all unused libraries (~ v8.xxxx)
@@ -16,7 +19,6 @@ The first value of version (before '.') fits with following:
 - Trying to reduce total inheritance of client classes (optimization) (~ v12.xxxx) 
 - Delete server part of project (~ v13.xxxx)
 - Rewrite all libraries to modules (but that feature can implemented only at C++26) (~ v14.xxxx)
-- PBR (~ v15.xxxx)
 - Clouds (graphics) (~ v16.xxxx)
 - Sound Occlusion (~ v17.xxxx)
 
