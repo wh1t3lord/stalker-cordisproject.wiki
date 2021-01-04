@@ -1,5 +1,6 @@
 # You must have installed on your system this
 - Git
+- Git lfs
 - Cmake
 
 1. git clone https://github.com/diamondhat/cordisproject.git
